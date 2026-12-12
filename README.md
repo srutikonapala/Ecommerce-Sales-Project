@@ -33,7 +33,7 @@ An interactive Power BI dashboard that analyzes three years of ecommerce sales (
 
 - **Power BI Desktop**: data modeling, visuals, slicers, interactivity
 - **DAX**: measures such as Total Sales, Total Profit, Average Profit %
-- **Excel / SQL**: data cleaning and preparation `[edit to match your workflow]`
+- **Excel**: data cleaning and preparation 
 
 ## 🖥️ Dashboard Features
 
