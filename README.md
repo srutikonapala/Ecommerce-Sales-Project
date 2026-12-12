@@ -43,12 +43,4 @@ An interactive Power BI dashboard that analyzes three years of ecommerce sales (
 - Regional sales comparison
 - Monthly sales vs. profit trend and monthly profit trend line
 - Interactive slicers for **Category**, **Region**, and **Order Date**
-
-## 📁 Repository Structure
-
-```
-├── Ecommerce_Dashboard.pbix     # Power BI file
-├── Ecommerce_Dashboard.png      # Dashboard screenshot
-├── data/                        # Dataset (if shareable)
-└── README.md
 ```
